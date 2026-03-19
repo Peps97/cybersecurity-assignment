@@ -1,0 +1,33 @@
+pwd Print current directory
+pwd
+ls  List files/folders
+
+ls -la  (detailed + hidden)
+
+cd  Change directorycd /home/user
+
+cd .. Go up one levelcd ..
+
+cd ~ Go to home directory
+
+mkdir Create a folder mkdir myfolder
+
+touch Create an empty file touch file.txt
+
+cp Copy file/folder cp file.txt /tmp/
+
+mv Move or rename mv old.txt new.txt
+
+rm Delete a file rm file.txt
+
+rm -rf Delete folder (force) rm -rf myfolder
+
+cat Print file contents cat file.txt
+
+less Scroll through a file less file.txt
+
+head Show first 10 lines head file.txt
+
+tail Show last 10 lines tail -f log.txt
+
+nano Simple text editor nano file.txt
